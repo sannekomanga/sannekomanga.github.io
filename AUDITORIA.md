@@ -1,6 +1,6 @@
 # AUDITORÍA DEL REPOSITORIO
 
-**Fecha:** 2026-12-16 15:56 UTC  
+**Fecha:** 2026-12-17 11:38 UTC  
 **Auditor:** Auditor Automático v2.1  
 **Modo:** Solo lectura — Repositorio completo  
 **Estado:** COMPLETADA CON LIMITACIONES
@@ -8,7 +8,7 @@
 ## Resumen
 
 La revisión local (gitleaks + semgrep + heurísticas) se ejecutó correctamente.  
-El análisis de IA no pudo completarse: `400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5gHbkaJ7ofwSh7yMps3, path: /v1/messages, type: invalid_request_error)`
+El análisis de IA no pudo completarse: `400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011Ci7ERQaKaezfiXu941N1p, path: /v1/messages, type: invalid_request_error)`
 
 ## Métricas
 
@@ -46,8 +46,6 @@ Las ejecuciones posteriores añadirán una entrada con fecha, resumen y hallazgo
 ---
 
 **Regla:** este auditor informa; no modifica archivos del proyecto salvo `AUDITORIA.md`.
-### 2026-12-11 21:55 UTC
-- Archivos: 15 | Hallazgos locales: 3 | Evento: schedule
 ### 2026-12-12 20:41 UTC
 - Archivos: 15 | Hallazgos locales: 3 | Evento: schedule
 ### 2026-12-13 19:53 UTC
@@ -57,4 +55,6 @@ Las ejecuciones posteriores añadirán una entrada con fecha, resumen y hallazgo
 ### 2026-12-16 01:05 UTC
 - Archivos: 15 | Hallazgos locales: 3 | Evento: schedule
 ### 2026-12-16 15:56 UTC
+- Archivos: 15 | Hallazgos locales: 3 | Evento: schedule
+### 2026-12-17 11:38 UTC
 - Archivos: 15 | Hallazgos locales: 3 | Evento: schedule
